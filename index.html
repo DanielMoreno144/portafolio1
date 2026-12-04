@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es" data-bs-theme="dark" data-palette="azul">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portafolio Daniel</title>
+<meta name="description" content="Portafolio de Daniel, analista y desarrollador de software: aplicaciones web, móviles y de datos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/tema.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/secciones.css">
+</head>
+<body>
+
+<!-- Iconos (se usan con <use href="#i-nombre">) -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="m22 6-10 7L2 6"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M3 21c3 0 7-1 7-8V5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h4M15 21c3 0 7-1 7-8V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h4"/></symbol>
+</svg>
+
+<header class="site-nav">
+  <nav class="navbar navbar-expand-lg" id="navMain" aria-label="Principal">
+    <div class="container">
+      <a class="navbar-brand brand" href="#inicio">
+        <svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg>
+        <span>Daniel<em>.dev</em></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir el menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav mx-lg-auto">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tecnologias">Tecnologías</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="d-flex flex-wrap gap-2 nav-actions">
+          <button class="btn btn-outline-primary btn-sm" type="button" data-bs-toggle="offcanvas" data-bs-target="#panel" aria-controls="panel">
+            <svg class="icon" aria-hidden="true"><use href="#i-sliders"></use></svg> Colores
+          </button>
+          <a class="btn btn-primary btn-sm" href="#contacto">Contáctame <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <!-- Portada -->
+  <section class="hero" id="inicio">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 order-2 order-lg-1">
+          <span class="tag-badge">Analista y desarrollador de software</span>
+          <h1 class="hero-title">Hola, soy <span class="hl">Daniel</span><span class="hero-sub">Construyo software que se usa.</span></h1>
+          <p class="hero-lead">Analizo el problema, diseño la interfaz y programo aplicaciones web y móviles en español, con atención al detalle y a la experiencia de quien las usa.</p>
+          <div class="d-flex flex-wrap gap-3 hero-actions">
+            <a class="btn btn-primary btn-lg" href="#proyectos">Ver mis proyectos <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <span id="cvSlot"></span>
+          </div>
+          <p class="mini-label">Tecnologías con las que trabajo</p>
+          <ul class="tech-row" id="techRow" aria-label="Tecnologías"></ul>
+        </div>
+        <div class="col-lg-6 order-1 order-lg-2">
+          <div class="hero-visual">
+            <div class="dots" aria-hidden="true"></div>
+            <div class="orb" aria-hidden="true"></div>
+            <img id="foto" class="hero-photo" src="img/foto_ejemplo.png" alt="Foto de Daniel" width="520" height="620">
+            <div class="codecard" aria-hidden="true">
+              <div class="codecard-bar"><span>&lt;/&gt; perfil.js</span><i></i></div>
+<pre><span class="k">const</span> daniel = {
+  rol: <span class="s">"Analista y dev"</span>,
+  areas: [<span class="s">"web"</span>, <span class="s">"móvil"</span>,
+          <span class="s">"datos"</span>],
+  idioma: <span class="s">"español"</span>
+};</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre mí -->
+  <section class="about" id="sobre-mi">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6">
+          <span class="tag-badge">Sobre mí</span>
+          <h2 class="title-left">Me apasiona crear soluciones digitales</h2>
+          <ul class="nav nav-tabs" id="aboutTabs" role="tablist">
+            <li class="nav-item" role="presentation"><button class="nav-link active" id="t1" data-bs-toggle="tab" data-bs-target="#p1" type="button" role="tab" aria-controls="p1" aria-selected="true">Perfil</button></li>
+            <li class="nav-item" role="presentation"><button class="nav-link" id="t2" data-bs-toggle="tab" data-bs-target="#p2" type="button" role="tab" aria-controls="p2" aria-selected="false">Cómo trabajo</button></li>
+            <li class="nav-item" role="presentation"><button class="nav-link" id="t3" data-bs-toggle="tab" data-bs-target="#p3" type="button" role="tab" aria-controls="p3" aria-selected="false">Lo que busco</button></li>
+          </ul>
+          <div class="tab-content">
+            <div class="tab-pane fade show active" id="p1" role="tabpanel" aria-labelledby="t1" tabindex="0">
+              <p>Me gusta entender qué necesita la persona que va a usar el sistema antes de escribir la primera línea de código. Después construyo, pruebo y ajusto hasta que funcione como debe.</p>
+              <p>He desarrollado aplicaciones de salud y bienestar, menús digitales, paneles con bases de datos y experiencias interactivas, casi siempre con interfaces en español.</p>
+            </div>
+            <div class="tab-pane fade" id="p2" role="tabpanel" aria-labelledby="t2" tabindex="0">
+              <ul>
+                <li>Trabajo en equipo, repartiendo tareas con otros desarrolladores.</li>
+                <li>Pruebo cada cambio y reporto con precisión lo que falla.</li>
+                <li>Prefiero corregir lo puntual antes que reescribirlo todo.</li>
+                <li>Separo estilos, lógica y datos en archivos distintos.</li>
+              </ul>
+            </div>
+            <div class="tab-pane fade" id="p3" role="tabpanel" aria-labelledby="t3" tabindex="0">
+              <p>Un puesto de analista o desarrollador de software donde pueda aportar desde el análisis de requerimientos hasta la construcción de aplicaciones web y móviles, y seguir aprendiendo junto a un equipo.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6"><div class="stats" id="stats"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tecnologías -->
+  <section class="skills" id="tecnologias">
+    <div class="container">
+      <span class="tag-badge d-table mx-auto">Tecnologías</span>
+      <h2 class="section-title">Con lo que construyo</h2>
+      <p class="section-intro">La barra muestra en cuántos de mis proyectos usé cada tecnología.</p>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3" id="techGrid"></div>
+    </div>
+  </section>
+
+  <!-- Proyectos -->
+  <section class="projects" id="proyectos">
+    <div class="container">
+      <span class="tag-badge d-table mx-auto">Proyectos</span>
+      <h2 class="section-title">Algunos de mis trabajos</h2>
+      <p class="section-intro">Visita cada página o abre los detalles para ver qué hice en ella.</p>
+      <ul class="nav nav-pills justify-content-center" id="filtros" role="group" aria-label="Filtrar proyectos">
+        <li class="nav-item"><button class="nav-link active" type="button" data-f="todos" aria-pressed="true">Todos</button></li>
+        <li class="nav-item"><button class="nav-link" type="button" data-f="web" aria-pressed="false">Web</button></li>
+        <li class="nav-item"><button class="nav-link" type="button" data-f="movil" aria-pressed="false">Móvil</button></li>
+        <li class="nav-item"><button class="nav-link" type="button" data-f="datos" aria-pressed="false">Datos</button></li>
+      </ul>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4" id="grid"></div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section class="contact" id="contacto">
+    <div class="container">
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-4">
+          <span class="tag-badge">Trabajemos juntos</span>
+          <h2 class="title-left">¿Tienes una vacante o un proyecto en mente?</h2>
+          <p class="muted">Escríbeme y conversamos sobre el puesto, el equipo y cómo puedo aportar.</p>
+          <button class="btn btn-primary" type="button" id="btnEscribir">Copiar mi correo <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></button>
+        </div>
+        <div class="col-lg-4">
+          <figure class="goal-card">
+            <svg class="icon goal-icon" aria-hidden="true"><use href="#i-quote"></use></svg>
+            <blockquote>Busco un puesto de analista o desarrollador de software para aportar desde el análisis de requerimientos hasta la entrega de aplicaciones web y móviles.</blockquote>
+            <figcaption>Lo que busco</figcaption>
+          </figure>
+        </div>
+        <div class="col-lg-4">
+          <p class="mini-label">Sígueme</p>
+          <div class="d-flex gap-2 mb-4" id="redes"></div>
+          <ul class="list-group" id="contactos"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container d-flex flex-wrap justify-content-between gap-2">
+    <span>© 2026 Daniel. Todos los derechos reservados.</span>
+    <span>Análisis y desarrollo de software</span>
+  </div>
+</footer>
+
+<!-- Detalle de proyecto -->
+<div class="modal fade" id="detalle" tabindex="-1" aria-labelledby="detalleTitulo" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title h5" id="detalleTitulo"></h3>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-banner" id="detalleBanner"></div>
+        <p id="detalleTexto" class="muted"></p>
+        <h4 class="h6">Qué hice</h4>
+        <ul id="detalleLista"></ul>
+        <div class="chips" id="detalleStack"></div>
+      </div>
+      <div class="modal-footer justify-content-start gap-3" id="detalleLinks"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Panel de colores -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="panel" aria-labelledby="panelTitulo">
+  <div class="offcanvas-header">
+    <h3 class="offcanvas-title h5" id="panelTitulo">Colores</h3>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+  </div>
+  <div class="offcanvas-body">
+    <p class="muted small">Elige la paleta que prefieras. Se recuerda en este navegador.</p>
+    <div class="d-grid gap-2">
+      <input type="radio" class="btn-check" name="paleta" id="pal-azul" value="azul" checked>
+      <label class="btn btn-outline-primary palette-option" for="pal-azul">Azul y negro <span class="sw sw-azul"><i></i><i></i><i></i></span></label>
+      <input type="radio" class="btn-check" name="paleta" id="pal-beige" value="beige">
+      <label class="btn btn-outline-primary palette-option" for="pal-beige">Beige claro <span class="sw sw-beige"><i></i><i></i><i></i></span></label>
+      <input type="radio" class="btn-check" name="paleta" id="pal-medianoche" value="medianoche">
+      <label class="btn btn-outline-primary palette-option" for="pal-medianoche">Medianoche <span class="sw sw-medianoche"><i></i><i></i><i></i></span></label>
+      <input type="radio" class="btn-check" name="paleta" id="pal-arena" value="arena">
+      <label class="btn btn-outline-primary palette-option" for="pal-arena">Carbón y arena <span class="sw sw-arena"><i></i><i></i><i></i></span></label>
+    </div>
+  </div>
+</div>
+
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div class="toast" id="aviso" role="status" aria-live="polite" aria-atomic="true"><div class="toast-body" id="avisoTexto"></div></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/utilidades.js"></script>
+<script src="js/tema.js"></script>
+<script src="js/proyectos.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

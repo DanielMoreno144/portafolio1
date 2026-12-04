@@ -1,0 +1,68 @@
+
+
+/* Paleta 1: Azul y negro (predeterminada) */
+html:root {
+  --font-display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+
+  --bg-rgb: 8 11 22;          /* fondo principal */
+  --surface-rgb: 15 21 40;    /* tarjetas */
+  --surface2-rgb: 11 16 32;   /* secciones alternas */
+  --text-rgb: 237 233 222;    /* texto */
+  --muted-rgb: 148 158 182;   /* texto secundario */
+  --accent-rgb: 47 107 255;   /* azul de botones */
+  --soft-rgb: 143 176 255;    /* azul claro de detalles */
+  --sand-rgb: 236 227 209;    /* beige */
+  --on-accent-rgb: 255 255 255;
+  --line-rgb: 33 43 73;       /* bordes */
+  color-scheme: dark;
+}
+
+/* Paleta 2: Beige claro */
+html:root[data-palette="beige"] {
+  --bg-rgb: 244 238 226;  --surface-rgb: 252 249 242;  --surface2-rgb: 236 227 209;
+  --text-rgb: 16 21 36;   --muted-rgb: 80 86 104;
+  --accent-rgb: 27 63 168;  --soft-rgb: 27 63 168;  --sand-rgb: 16 21 36;
+  --on-accent-rgb: 255 255 255;  --line-rgb: 214 203 178;
+  color-scheme: light;
+}
+
+/* Paleta 3: Medianoche */
+html:root[data-palette="medianoche"] {
+  --bg-rgb: 7 14 36;  --surface-rgb: 14 26 62;  --surface2-rgb: 10 20 50;
+  --text-rgb: 232 238 255;  --muted-rgb: 157 176 224;
+  --accent-rgb: 91 140 255;  --soft-rgb: 169 192 255;  --sand-rgb: 236 227 209;
+  --on-accent-rgb: 7 14 36;  --line-rgb: 36 54 104;
+  color-scheme: dark;
+}
+
+/* Paleta 4: Carbón y arena */
+html:root[data-palette="arena"] {
+  --bg-rgb: 14 14 14;  --surface-rgb: 26 25 23;  --surface2-rgb: 19 18 17;
+  --text-rgb: 241 234 217;  --muted-rgb: 163 157 140;
+  --accent-rgb: 216 191 138;  --soft-rgb: 232 214 174;  --sand-rgb: 236 227 209;
+  --on-accent-rgb: 14 14 14;  --line-rgb: 52 49 43;
+  color-scheme: dark;
+}
+
+/* Colores listos para usar y conexión con Bootstrap */
+html:root {
+  --bg: rgb(var(--bg-rgb));
+  --surface: rgb(var(--surface-rgb));
+  --surface2: rgb(var(--surface2-rgb));
+  --text: rgb(var(--text-rgb));
+  --muted: rgb(var(--muted-rgb));
+  --accent: rgb(var(--accent-rgb));
+  --soft: rgb(var(--soft-rgb));
+  --sand: rgb(var(--sand-rgb));
+  --on-accent: rgb(var(--on-accent-rgb));
+  --line: rgb(var(--line-rgb));
+
+  --bs-body-bg: var(--bg);  --bs-body-bg-rgb: var(--bg-rgb);
+  --bs-body-color: var(--text);  --bs-body-color-rgb: var(--text-rgb);
+  --bs-emphasis-color: var(--text);  --bs-secondary-color: var(--muted);
+  --bs-border-color: var(--line);  --bs-primary-rgb: var(--accent-rgb);
+  --bs-link-color-rgb: var(--soft-rgb);  --bs-link-hover-color-rgb: var(--soft-rgb);
+  --bs-body-font-family: var(--font-body);  --bs-body-line-height: 1.6;
+}

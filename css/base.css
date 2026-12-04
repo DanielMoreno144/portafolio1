@@ -1,0 +1,67 @@
+/* ==========================================================
+   base.css — estilos generales: texto, botones, menú, iconos
+   ========================================================== */
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); font-family: var(--font-body); }
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px);
+  background: var(--bg); z-index: 1040;
+}
+h1, h2, h3, h4, h5 { font-family: var(--font-display); letter-spacing: -0.02em; text-wrap: balance; }
+:focus-visible { outline: 2px solid var(--soft); outline-offset: 3px; }
+section { padding-block: 4.5rem; scroll-margin-top: 72px; }
+.container {
+  max-width: 1140px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.muted { color: var(--muted); }
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.icon {
+  width: 1.1em; height: 1.1em; flex-shrink: 0; vertical-align: -0.15em;
+  fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+}
+
+/* Etiquetas y títulos de sección */
+.tag-badge {
+  display: inline-block; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase;
+  padding: 6px 12px; border-radius: 6px; color: var(--soft);
+  background: rgb(var(--accent-rgb) / 0.14); border: 1px solid rgb(var(--accent-rgb) / 0.35);
+}
+.mini-label { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 0 0 0.9rem; }
+.title-left { font-size: clamp(1.7rem, 3.6vw, 2.4rem); line-height: 1.12; margin: 1rem 0 1.25rem; }
+.section-title { font-size: clamp(1.7rem, 3.6vw, 2.4rem); text-align: center; margin: 1rem 0 0.5rem; }
+.section-title::after { content: ""; display: block; width: 48px; height: 3px; border-radius: 2px; background: var(--accent); margin: 0.9rem auto 0; }
+.section-intro { text-align: center; color: var(--muted); max-width: 52ch; margin: 1rem auto 2.25rem; }
+
+/* Botones */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; font-weight: 600; border-radius: 8px; }
+.btn-primary {
+  --bs-btn-bg: var(--accent); --bs-btn-border-color: var(--accent); --bs-btn-color: var(--on-accent);
+  --bs-btn-hover-bg: var(--soft); --bs-btn-hover-border-color: var(--soft); --bs-btn-hover-color: var(--on-accent);
+  --bs-btn-active-bg: var(--soft); --bs-btn-active-border-color: var(--soft); --bs-btn-active-color: var(--on-accent);
+  --bs-btn-disabled-bg: var(--accent); --bs-btn-disabled-border-color: var(--accent); --bs-btn-disabled-color: var(--on-accent);
+  --bs-btn-focus-shadow-rgb: var(--accent-rgb);
+}
+.btn-outline-primary {
+  --bs-btn-color: var(--text); --bs-btn-border-color: var(--line);
+  --bs-btn-hover-bg: transparent; --bs-btn-hover-color: var(--text); --bs-btn-hover-border-color: var(--soft);
+  --bs-btn-active-bg: transparent; --bs-btn-active-color: var(--text); --bs-btn-active-border-color: var(--soft);
+  --bs-btn-disabled-color: var(--muted); --bs-btn-disabled-border-color: var(--line);
+  --bs-btn-focus-shadow-rgb: var(--accent-rgb);
+}
+
+/* Menú */
+.site-nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 1030; background: rgb(var(--bg-rgb) / 0.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.navbar {
+  --bs-navbar-color: var(--muted); --bs-navbar-hover-color: var(--text); --bs-navbar-active-color: var(--text);
+  --bs-navbar-brand-color: var(--text); --bs-navbar-brand-hover-color: var(--text);
+  --bs-navbar-toggler-border-color: var(--line); --bs-navbar-toggler-focus-width: 0.2rem;
+  padding-block: 12px;
+}
+.brand { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-display); font-weight: 700; }
+.brand .icon { color: var(--soft); width: 1.4em; height: 1.4em; }
+.brand em { font-style: normal; color: var(--soft); }
+.navbar .nav-link { padding-block: 0.5rem; }
+.navbar .nav-link.active { box-shadow: inset 0 -2px 0 var(--accent); }
+@media (max-width: 991.98px) { .navbar-collapse { padding-block: 0.5rem 0.75rem; } .navbar .nav-link.active { box-shadow: none; color: var(--soft); } }
